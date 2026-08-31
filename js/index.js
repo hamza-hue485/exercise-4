@@ -49,7 +49,6 @@ popupPrev.addEventListener("click", function(){
     
 liIndicators.forEach(function (item, i){
         item.addEventListener("click", function() {
-            currentIndex = i;/*perfect*/
             updatePopupImg(i);
     });      
 });
